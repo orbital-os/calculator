@@ -5,7 +5,7 @@
 
 #include "ui/theme.h"
 
-using namespace dot::ui;
+using namespace orbital::ui;
 
 void addCalculatorColors(ColorMixer& mixer, const Theme& theme)
 {

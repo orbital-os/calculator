@@ -25,5 +25,5 @@ public:
         driver.layout();
     }
 
-    dot::ui::TestDriver driver{m_window.window(), [](const std::string& message) { ADD_FAILURE() << message; }};
+    orbital::ui::TestDriver driver{m_window.window(), [](const std::string& message) { ADD_FAILURE() << message; }};
 };

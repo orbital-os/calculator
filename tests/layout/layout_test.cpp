@@ -18,7 +18,7 @@
 
 #include <cmath>
 
-using namespace dot::ui;
+using namespace orbital::ui;
 
 static RectF windowRect(const View* view)
 {

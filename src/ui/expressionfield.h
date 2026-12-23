@@ -7,14 +7,14 @@
 
 #include <string>
 
-namespace dot::ui {
+namespace orbital::ui {
 class Label;
 }
 
 // The expression being typed, in large text against the right margin; its
 // start slides out at the left margin once it is wider than the space
 // between them. Not editable: the keypad and the keyboard change it.
-class ExpressionField : public dot::ui::View
+class ExpressionField : public orbital::ui::View
 {
 public:
     static constexpr double FontSize = 20;
@@ -24,13 +24,13 @@ public:
     const std::string& text() const;
     void setText(const std::string& text);
 
-    dot::ui::Label* label() const { return m_label; }
+    orbital::ui::Label* label() const { return m_label; }
 
 protected:
     void layout() override;
 
 private:
     // The space between the margins, which clips the label.
-    dot::ui::View* m_clip;
-    dot::ui::Label* m_label;
+    orbital::ui::View* m_clip;
+    orbital::ui::Label* m_label;
 };

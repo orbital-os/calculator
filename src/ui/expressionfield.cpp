@@ -8,7 +8,7 @@
 
 #include <algorithm>
 
-using namespace dot::ui;
+using namespace orbital::ui;
 
 ExpressionField::ExpressionField()
     : m_clip(addChild<View>())

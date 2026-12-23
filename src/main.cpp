@@ -11,7 +11,7 @@
 #include <cstdio>
 #include <string>
 
-using namespace dot;
+using namespace orbital;
 
 static int parseArguments(int argc, char** argv, bool* quit)
 {

@@ -10,7 +10,7 @@
 
 #include <gtest/gtest.h>
 
-using namespace dot::ui;
+using namespace orbital::ui;
 
 static std::string clipboardText()
 {

@@ -14,7 +14,7 @@
 #include <algorithm>
 #include <cmath>
 
-using namespace dot::ui;
+using namespace orbital::ui;
 
 static constexpr int kColumns = 4;
 static constexpr int kRows = 5;

@@ -17,7 +17,7 @@ class ExpressionField;
 class HistoryView;
 class Keypad;
 
-namespace dot::ui {
+namespace orbital::ui {
 class AboutDialog;
 class Menu;
 struct KeyEvent;
@@ -32,12 +32,12 @@ public:
     static constexpr double ExpressionHeight = 40;
 
     // Fixed: the history's visible rows, the expression and the keypad at the width.
-    static dot::ui::SizeF size();
+    static orbital::ui::SizeF size();
 
     CalculatorWindow();
     ~CalculatorWindow();
 
-    dot::ui::Window& window() { return m_window; }
+    orbital::ui::Window& window() { return m_window; }
     Calculator& calculator() { return m_calculator; }
 
     // What a keypad key does to the expression; Keypad::Backspace for the glyph key.
@@ -59,8 +59,8 @@ private:
     class Root;
 
     // A keyboard key holds its keypad key down until it is let go.
-    bool keyPress(const dot::ui::KeyEvent& event);
-    bool keyRelease(const dot::ui::KeyEvent& event);
+    bool keyPress(const orbital::ui::KeyEvent& event);
+    bool keyRelease(const orbital::ui::KeyEvent& event);
     void releaseKeys();
     // After the expression or the history changed.
     void update();
@@ -69,11 +69,11 @@ private:
     void retranslate();
 
     Calculator m_calculator;
-    dot::ui::Window m_window;
+    orbital::ui::Window m_window;
     Root* m_root;
-    std::unique_ptr<dot::ui::Menu> m_mainMenu;
-    std::unique_ptr<dot::ui::AboutDialog> m_about;
+    std::unique_ptr<orbital::ui::Menu> m_mainMenu;
+    std::unique_ptr<orbital::ui::AboutDialog> m_about;
     // The keypad keys held down from the keyboard, by the keyboard key.
     std::map<uint64_t, std::string> m_heldKeys;
-    dot::base::Subscription m_languageChanged;
+    orbital::base::Subscription m_languageChanged;
 };

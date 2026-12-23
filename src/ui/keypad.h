@@ -11,13 +11,13 @@
 #include <string>
 #include <vector>
 
-namespace dot::ui {
+namespace orbital::ui {
 class Icon;
 class Label;
 }
 
 // A key of the keypad: a round plate as large as the key, with a label or a glyph.
-class KeypadButton : public dot::ui::View
+class KeypadButton : public orbital::ui::View
 {
 public:
     enum class Kind {
@@ -42,16 +42,16 @@ public:
 
 protected:
     void layout() override;
-    void paint(dot::ui::Painter& painter) override;
+    void paint(orbital::ui::Painter& painter) override;
     void pointerEnter() override;
     void pointerLeave() override;
-    void pointerPress(const dot::ui::PointerEvent& event) override;
-    void pointerRelease(const dot::ui::PointerEvent& event) override;
+    void pointerPress(const orbital::ui::PointerEvent& event) override;
+    void pointerRelease(const orbital::ui::PointerEvent& event) override;
 
 private:
     Kind m_kind;
-    dot::ui::Label* m_label = nullptr;
-    dot::ui::Icon* m_icon = nullptr;
+    orbital::ui::Label* m_label = nullptr;
+    orbital::ui::Icon* m_icon = nullptr;
     // The glyph's size as a share of the key's.
     double m_glyphScale = 0.29;
     bool m_hovered = false;
@@ -61,7 +61,7 @@ private:
 
 // The standard keypad: four columns and five rows of round keys, as large as
 // the width or the height allows, centred.
-class Keypad : public dot::ui::View
+class Keypad : public orbital::ui::View
 {
 public:
     // What the keys send: the digits and operators as they read, Clear for
@@ -81,7 +81,7 @@ public:
 
 protected:
     void layout() override;
-    void paint(dot::ui::Painter& painter) override;
+    void paint(orbital::ui::Painter& painter) override;
 
 private:
     std::vector<KeypadButton*> m_buttons;

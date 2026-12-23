@@ -17,7 +17,7 @@
 #include <fstream>
 #include <string>
 
-using namespace dot;
+using namespace orbital;
 
 int main(int argc, char** argv)
 {

@@ -8,7 +8,7 @@
 
 #include <gtest/gtest.h>
 
-using namespace dot::ui;
+using namespace orbital::ui;
 
 static size_t historyCount(TestDriver& driver)
 {
