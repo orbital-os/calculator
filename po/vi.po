@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: dot-calculator\n"
+"Project-Id-Version: orbital-calculator\n"
 "Report-Msgid-Bugs-To: https://github.com/dot-linux\n"
 "POT-Creation-Date: 2026-11-06 21:53+0800\n"
 "PO-Revision-Date: 2026-11-06 21:53+0800\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: src/ui/calculatorwindow.cpp dot-calculator.desktop
+#: src/ui/calculatorwindow.cpp orbital-calculator.desktop
 msgid "Calculator"
 msgstr "Máy tính"
 
@@ -56,10 +56,10 @@ msgstr "Thu nhỏ"
 msgid "A simple calculator"
 msgstr "Một máy tính đơn giản"
 
-#: dot-calculator.desktop
+#: orbital-calculator.desktop
 msgid "Perform calculations"
 msgstr "Thực hiện phép tính"
 
-#: dot-calculator.desktop
+#: orbital-calculator.desktop
 msgid "Math;Arithmetic;"
 msgstr "Toán;Số học;Tính toán;Máy tính;Math;Calculator;"

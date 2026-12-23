@@ -2,7 +2,7 @@
 Version=1.0
 Name=Calculator
 Comment=Perform calculations
-Exec=dot-calculator
+Exec=orbital-calculator
 Icon=accessories-calculator
 Terminal=false
 Type=Application

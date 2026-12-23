@@ -3,7 +3,7 @@
 
 cmake_minimum_required(VERSION 3.16)
 
-project(dot-calculator VERSION 1.0 LANGUAGES CXX)
+project(orbital-calculator VERSION 1.0 LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -48,8 +48,8 @@ target_link_libraries(${PROJECT_NAME} PRIVATE calculator-ui)
 
 install(TARGETS ${PROJECT_NAME} RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})
 
-dot_add_translations(dot-calculator SOURCES src DESKTOP_FILES dot-calculator.desktop)
-install(FILES ${CMAKE_CURRENT_BINARY_DIR}/dot-calculator.desktop DESTINATION ${CMAKE_INSTALL_DATADIR}/applications)
+dot_add_translations(orbital-calculator SOURCES src DESKTOP_FILES orbital-calculator.desktop)
+install(FILES ${CMAKE_CURRENT_BINARY_DIR}/orbital-calculator.desktop DESTINATION ${CMAKE_INSTALL_DATADIR}/applications)
 
 if(BUILD_TESTING)
     add_subdirectory(tests)

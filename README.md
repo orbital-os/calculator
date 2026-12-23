@@ -6,7 +6,7 @@ calculations above the one you are typing.
 
 ## Dependencies
 
-Calculator uses dot-toolkit; GoogleTest for the tests.
+Calculator uses orbital-toolkit; GoogleTest for the tests.
 
 ```sh
 sudo apt install cmake libgtest-dev

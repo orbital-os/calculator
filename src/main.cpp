@@ -27,7 +27,7 @@ static int parseArguments(int argc, char** argv, bool* quit)
             return 0;
         }
         if (argument == "-v" || argument == "--version") {
-            std::printf("dot-calculator %s\n", CALCULATOR_VERSION);
+            std::printf("orbital-calculator %s\n", CALCULATOR_VERSION);
             *quit = true;
             return 0;
         }
@@ -46,8 +46,8 @@ int main(int argc, char** argv)
         return status;
 
     ui::Application app(argc, argv);
-    app.setApplicationId("dot-calculator");
-    i18n::setDomain("dot-calculator");
+    app.setApplicationId("orbital-calculator");
+    i18n::setDomain("orbital-calculator");
     for (const auto& [name, svg] : embeddedIcons())
         ui::Icon::registerGlyph(std::string(name), std::string(svg));
 

@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: dot-calculator\n"
+"Project-Id-Version: orbital-calculator\n"
 "Report-Msgid-Bugs-To: https://github.com/dot-linux\n"
 "POT-Creation-Date: 2026-11-06 21:53+0800\n"
 "PO-Revision-Date: 2026-11-29 12:00+0800\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: src/ui/calculatorwindow.cpp dot-calculator.desktop
+#: src/ui/calculatorwindow.cpp orbital-calculator.desktop
 msgid "Calculator"
 msgstr "Hesap Makinesi"
 
@@ -56,10 +56,10 @@ msgstr "Küçült"
 msgid "A simple calculator"
 msgstr "Basit bir hesap makinesi"
 
-#: dot-calculator.desktop
+#: orbital-calculator.desktop
 msgid "Perform calculations"
 msgstr "Hesaplama yapın"
 
-#: dot-calculator.desktop
+#: orbital-calculator.desktop
 msgid "Math;Arithmetic;"
 msgstr "Matematik;Aritmetik;Hesap;"
